@@ -1,0 +1,119 @@
+Multi-Dimensional Retail Analytics on Istanbul Shopping Data
+
+1. Dataset Overview
+
+* Dataset Name: customer_shopping_data.csv
+* Libraries:Pandas,Matplotlib,Seaborn
+* Number of Rows:99457
+* Number of Columns:10
+
+Methedology:
+
+1.1 Dataset Inspection
+
+The dataset was inspected using the following methods:
+
+* shape was used to identify the number of rows and columns.
+* head() was used to preview the first five records.
+* Column names and data types were examined.
+* Missing values were checked using isnull().sum().
+* Duplicate records were checked using duplicated().sum().
+
+1.2 Data Cleaning and Preparation
+
+* No missing values were found in the dataset.
+* No duplicate records were detected.
+* The invoice_date column was converted to datetime format.
+* Year and month were extracted from the invoice_date for time-based analysis.
+
+
+
+2.1 Exploratory Data Analysis (EDA)
+
+Total revenue was calculated and analyzed across the following dimensions:
+
+* Category
+* Shopping_mall
+* Payment_method
+* Gender
+
+The analysis was performed to understand overall sales performance and customer purchasing behavior.
+
+2.2 Category-Level Analysis
+
+The following calculations were performed for each product category:
+
+* Average purchase amount
+* Revenue ranking
+* Share of total revenue (%)
+
+These calculations helped identify the highest-performing categories and their contribution to overall sales.
+
+2.3 Pivot Table Analysis
+
+Shopping Mall vs. Category
+
+A pivot table was created using shopping_mall and category to calculate total revenue for each combination.
+
+This analysis was used to compare category-level revenue across different shopping malls.
+
+Year vs. Category
+
+A pivot table was created using year and category to compare total revenue across the years 2021–2023.
+
+This table was used to examine yearly revenue trends for each product category.
+
+Gender vs. Category
+
+A pivot table was created using gender and category to compare total spending by male and female customers across product categories.
+
+3. Data Visualization
+
+The following visualizations were created to present the analytical results:
+
+3.1 Shopping Mall vs. Category Heatmap
+
+A heatmap was created to visualize the shopping mall and category pivot table.
+
+It shows the revenue distribution across shopping malls and product categories.
+
+3.2 Yearly Revenue Trend
+
+A line chart was created to visualize yearly revenue trends by product category from 2021 to 2023.
+
+3.3 Gender-Based Spending Comparison
+
+A grouped bar chart was created to compare male and female spending across product categories.
+
+In additionally,The number and percentage of male and female customers were calculated to understand the gender distribution within the dataset.
+
+
+Bonus Features:
+
+4.2 Month-over-Month Revenue Growth
+
+Month-over-month (MoM) revenue growth rates were calculated for each shopping mall.
+
+The analysis was used to identify monthly revenue changes and growth patterns across shopping malls.
+
+4.3 Dominant Payment Method by Category
+
+The most frequently used payment method was identified for each product category.
+
+In additionally,The number and percentage of transactions for each payment method were calculated to examine customer payment preferences.
+
+
+5. Business Insights
+
+   1.Cash is still the most used payment method. Cash accounts for 44.69% of all transactions, ahead of Credit Card (35.12%) and Debit Card (20.19%), and it ranks first in every category. Mall management can encourage card payments with cashback or installment offers while keeping cash options available.
+
+2.Women drive most purchases. Women make 59.8% of all transactions vs. 40.2% for men. This means female shoppers are the core of mall traffic. Mall management should focus loyalty programs and seasonal promotions on women, and run targeted offers for men in high-value categories like Technology.
+
+3.Clothing in three malls drives a large share of revenue. The three darkest cells of the heatmap are all Clothing: Mall of Istanbul (~ 62M), Kanyon (~ 61M) and Metrocity (~ 47M). Together they bring about 170M, a major share of total revenue. Mall management should protect and expand Clothing space in these malls, and study why other malls sell less Clothing so their category mix can be improved.
+
+4.Three categories generate 95% of revenue. Technology (45.3%), Shoes (26.5%) and Clothing (23.1%) bring about 95% of total revenue, while the other five categories share only 5%, so mall management should give these three categories the best locations and marketing budget and use installment plans to push high-value sales.
+
+5.Business Insight 5: Monthly revenue swings sharply, and malls do not move together. Month-over-month growth often changes by 20-50% (for example +55.9% in March for one mall, -34.8% in August for another), and the same month can rise in one mall while falling in another. Mall management should plan staffing, stock and promotions mall by mall rather than with one calendar for all, and study why the more stable malls (such as Kanyon) fluctuate less.
+
+6.The dataset was successfully loaded, analyzed, and visualized to identify retail sales trends and customer purchasing patterns across Istanbul shopping malls.
+
